@@ -13,7 +13,7 @@ Built on IzaKastra's **wsdist** (Kastra FFXI Damage Simulator), with many new ta
 
 | | |
 |---|---|
-| File | `Aragan Damage Simulator Setup.exe` on the [Releases page](https://github.com/aragan/wsdist-Aragan-version/releases/latest) |
+| File | `Aragan.Damage.Simulator.Setup.exe` on the [Releases page](https://github.com/aragan/wsdist-Aragan-version/releases/latest) |
 | Size | 164 MB download, 181 MB installed |
 | System | Windows 10 / 11, 64-bit |
 | Install | Per user, no administrator rights needed. Start menu shortcut, desktop shortcut if you want one, and an uninstaller. |
