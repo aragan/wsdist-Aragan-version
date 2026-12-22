@@ -88,6 +88,12 @@ To use only your own gear, load your inventory in **My Gear** (Load Export), the
 |---|---|---|
 | ![Quicklook Evasion](images/quicklook_defense.png) | ![Quicklook TP](images/quicklook_tp.png) | ![Quicklook accuracy](images/quicklook_accuracy.png) |
 
+**Results: the best Evasion and DEF sets (PLD)**
+
+![Evasion results](images/results_evasion.png)
+
+![DEF results](images/results_def.png)
+
 ---
 
 ## Older version
